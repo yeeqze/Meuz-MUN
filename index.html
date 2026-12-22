@@ -1,277 +1,31 @@
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Meuz'MUN : simulation des Nations Unies réunissant des lycéens de Bar-le-Duc, Verdun, Stenay et Commercy autour de la biodiversité et des ressources naturelles.">
-    <meta name="theme-color" content="#0a1628">
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Meuz'MUN">
-    <meta property="og:title" content="Meuz'MUN - Modèle des Nations Unies">
-    <meta property="og:description" content="Meuz'MUN : simulation des Nations Unies réunissant des lycéens de Bar-le-Duc, Verdun, Stenay et Commercy autour de la biodiversité et des ressources naturelles.">
-    <meta property="og:image" content="https://yeeqze.github.io/Meuz-MUN/logo.jpg">
-    <meta property="og:url" content="https://yeeqze.github.io/Meuz-MUN/index.html">
-    <meta property="og:locale" content="fr_FR">
-    <link rel="icon" href="logo.jpg">
-    <title>Meuz'MUN - Modèle des Nations Unies</title>
-    <link rel="stylesheet" href="style.css">
-    <noscript><style>.reveal,.reveal-left,.reveal-right{opacity:1;transform:none}</style></noscript>
-</head>
-<body>
-    <a class="skip-link" href="#main">Aller au contenu</a>
-    <!-- Navigation -->
-    <nav id="navbar" aria-label="Navigation principale">
-        <div class="nav-container">
-            <a href="index.html" class="logo">
-                <img src="logo.jpg" alt="Meuz'MUN" style="height: 50px; width: auto;">
-            </a>
-            <button class="mobile-menu" type="button" aria-label="Ouvrir le menu" aria-controls="navLinks" aria-expanded="false"><span></span><span></span><span></span></button>
-            <ul class="nav-links" id="navLinks">
-                <li><a href="index.html" class="active" aria-current="page">Accueil</a></li>
-                <li><a href="about.html">À propos</a></li>
-                <li><a href="comites.html">Comités</a></li>
-                <li><a href="lycees.html">Lycées</a></li>
-                <li><a href="equipe.html">Équipe</a></li>
-                <li><a href="faq.html">FAQ</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </div>
-    </nav>
-    <main id="main">
-
-    <!-- Hero Section with Animated Gradient & Particles -->
-    <section class="hero">
-        <div class="hero-grid">
-            <div class="hero-content">
-                <h1>MEUZ'MUN</h1>
-                <p class="subtitle">Modèle des Nations Unies - Département Meusien</p>
-                <p class="hero-date">1er et 2 avril 2026</p>
-                <div class="cta-buttons">
-                    <a href="about.html" class="cta-button">Découvrir</a>
-                    <a href="comites.html" class="cta-button cta-secondary">Les Comités</a>
-                </div>
-                <dl class="spec">
-                    <div><dt>Lieu</dt><dd>Verdun</dd></div>
-                    <div><dt>Lycées</dt><dd>4</dd></div>
-                    <div><dt>Comités</dt><dd>4</dd></div>
-                    <div><dt>Langues</dt><dd>FR / EN</dd></div>
-                </dl>
-            </div>
-            <figure class="hero-map">
-                <svg viewBox="0 0 320 380" role="img" aria-labelledby="mapT">
-                    <title id="mapT">Schéma des quatre villes participantes en Meuse : Stenay, Verdun, Bar-le-Duc et Commercy</title>
-                    <defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="rgba(255,255,255,.08)"/></pattern></defs>
-                    <rect width="320" height="380" fill="url(#g)"/>
-                    <path class="route" d="M91 59 L161 176 L239 319 L79 315 L161 176" fill="none" stroke="#ffa500" stroke-width="1.5" stroke-linejoin="round"/>
-                    <g class="node"><circle cx="91" cy="59" r="6"/><text x="105" y="56" class="c">Stenay</text><text x="105" y="71" class="m">FAO</text></g>
-                    <g class="node host"><circle cx="161" cy="176" r="9"/><text x="177" y="173" class="c">Verdun</text><text x="177" y="188" class="m">UNDRR · sessions</text></g>
-                    <g class="node"><circle cx="239" cy="319" r="6"/><text x="239" y="343" class="c" text-anchor="middle">Commercy</text><text x="239" y="358" class="m" text-anchor="middle">UNESCO</text></g>
-                    <g class="node"><circle cx="79" cy="315" r="6"/><text x="79" y="343" class="c" text-anchor="middle">Bar-le-Duc</text><text x="79" y="358" class="m" text-anchor="middle">HLPF</text></g>
-                </svg>
-                <figcaption>Meuse : 4 lycées, 4 comités</figcaption>
-            </figure>
-        </div>
-    </section>
-
-    <!-- Info Section with Flip Cards -->
-    <section style="padding: 8rem 2rem; background: var(--dark); position: relative;">
-        <div class="container">
-            <h2 class="section-title">L'événement en bref</h2>
-            <div class="event-grid">
-                <div class="event-card">
-                    <div class="event-card-front">
-                        <div class="event-card-icon">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <circle cx="12" cy="12" r="10"></circle>
-                                <line x1="2" y1="12" x2="22" y2="12"></line>
-                                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
-                            </svg>
-                        </div>
-                        <h3>Simulation diplomatique</h3>
-                        <p style="color: rgba(255, 255, 255, 0.8);">Hover pour en savoir plus</p>
-                    </div>
-                    <div class="event-card-back">
-                        <h3>Une expérience unique</h3>
-                        <p>Incarnez un ambassadeur et participez à des débats sur les enjeux mondiaux actuels</p>
-                    </div>
-                </div>
-
-                <div class="event-card">
-                    <div class="event-card-front">
-                        <div class="event-card-icon">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <circle cx="12" cy="12" r="10"></circle>
-                                <polyline points="12 6 12 12 16 14"></polyline>
-                            </svg>
-                        </div>
-                        <h3>Problématique</h3>
-                        <p style="color: rgba(255, 255, 255, 0.8);">Hover pour en savoir plus</p>
-                    </div>
-                    <div class="event-card-back">
-                        <h3>Enjeu mondial</h3>
-                        <p>Protéger la biodiversité et les ressources naturelles face à la croissance démographique et économique</p>
-                    </div>
-                </div>
-
-                <div class="event-card">
-                    <div class="event-card-front">
-                        <div class="event-card-icon">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
-                                <polyline points="9 22 9 12 15 12 15 22"></polyline>
-                            </svg>
-                        </div>
-                        <h3>4 lycées meusiens</h3>
-                        <p style="color: rgba(255, 255, 255, 0.8);">Hover pour en savoir plus</p>
-                    </div>
-                    <div class="event-card-back">
-                        <h3>Collaboration</h3>
-                        <p>Bar-le-Duc, Verdun, Stenay et Commercy s'unissent pour cette aventure diplomatique</p>
-                    </div>
-                </div>
-
-                <div class="event-card">
-                    <div class="event-card-front">
-                        <div class="event-card-icon">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
-                            </svg>
-                        </div>
-                        <h3>4 comités</h3>
-                        <p style="color: rgba(255, 255, 255, 0.8);">Hover pour en savoir plus</p>
-                    </div>
-                    <div class="event-card-back">
-                        <h3>Débats bilingues</h3>
-                        <p>HLPF, UNDRR, FAO et UNESCO - Sessions en français et en anglais</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Timeline Section -->
-    <section style="padding: 8rem 2rem; background: linear-gradient(180deg, var(--dark) 0%, #1a2332 100%);">
-        <div class="container">
-            <h2 class="section-title">Déroulement de l'événement</h2>
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-content">
-                        <h3>Jour 1 - Matin</h3>
-                        <p>Cérémonie d'ouverture et présentation des comités. Allocutions du Secrétaire Général et introduction aux règles de procédure.</p>
-                    </div>
-                    <div class="timeline-dot"></div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-content">
-                        <h3>Jour 1 - Après-midi</h3>
-                        <p>Premières sessions de comités. Discours de position des délégations et début des négociations entre pays.</p>
-                    </div>
-                    <div class="timeline-dot"></div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-content">
-                        <h3>Jour 1 - Soirée</h3>
-                        <p>Soirée MUN au Lieu (Verdun 55320). Moment convivial pour renforcer les liens entre délégations.</p>
-                    </div>
-                    <div class="timeline-dot"></div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-content">
-                        <h3>Jour 2 - Matin</h3>
-                        <p>Sessions intensives de lobbying et rédaction des résolutions. Travail en groupe pour proposer des solutions concrètes.</p>
-                    </div>
-                    <div class="timeline-dot"></div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-content">
-                        <h3>Jour 2 - Après-midi</h3>
-                        <p>Vote des résolutions et cérémonie de clôture. Remise des prix et discours de conclusion.</p>
-                    </div>
-                    <div class="timeline-dot"></div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Stats Section with Glassmorphism -->
-    <section style="padding: 8rem 2rem; background: linear-gradient(135deg, #0066cc 0%, #0a1628 100%); position: relative; overflow: hidden;">
-        <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: radial-gradient(circle at 30% 50%, rgba(255, 165, 0, 0.15) 0%, transparent 50%); z-index: 0;"></div>
-        <div class="container" style="position: relative; z-index: 1;">
-            <h2 class="section-title">Meuz'MUN en chiffres</h2>
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 3rem; text-align: center;">
-                <div class="stat-item">
-                    <div class="stat-number" data-target="150">150</div>
-                    <div class="stat-label">Participants attendus</div>
-                </div>
-                <div class="stat-item">
-                    <div class="stat-number" data-target="4">4</div>
-                    <div class="stat-label">Comités</div>
-                </div>
-                <div class="stat-item">
-                    <div class="stat-number" data-target="2">2</div>
-                    <div class="stat-label">Jours d'événement</div>
-                </div>
-                <div class="stat-item">
-                    <div class="stat-number" data-target="4">4</div>
-                    <div class="stat-label">Lycées partenaires</div>
-                </div>
-            </div>
-            <div style="margin-top: 5rem; text-align: center;">
-                <div class="glass" style="display: inline-block; padding: 2rem 3rem; border-radius: 20px; margin-bottom: 1rem;">
-                    <p style="color: rgba(255, 255, 255, 0.95); font-size: 1.3rem; font-weight: 600;">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align: middle; margin-right: 10px;">
-                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
-                            <circle cx="12" cy="10" r="3"></circle>
-                        </svg>
-                        Centre Mondial de la Paix - Verdun
-                    </p>
-                </div>
-                <br>
-                <div class="glass" style="display: inline-block; padding: 2rem 3rem; border-radius: 20px;">
-                    <p style="color: rgba(255, 255, 255, 0.95); font-size: 1.3rem; font-weight: 600;">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align: middle; margin-right: 10px;">
-                            <path d="M5 12h14"></path>
-                            <path d="M12 5l7 7-7 7"></path>
-                        </svg>
-                        Soirée MUN au Lieu - Verdun 55320
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- CTA Section -->
-    <section style="padding: 8rem 2rem; background: var(--dark); text-align: center;">
-        <div class="container">
-            <h2 class="section-title">Prêt à participer ?</h2>
-            <p style="color: rgba(255, 255, 255, 0.8); font-size: 1.3rem; max-width: 700px; margin: 0 auto 3rem; line-height: 1.8;">
-                Rejoignez-nous pour cette expérience diplomatique unique et développez vos compétences en négociation, prise de parole et leadership.
-            </p>
-            <div style="display: flex; gap: 2rem; justify-content: center; flex-wrap: wrap;">
-                <a href="about.html" class="cta-button">En savoir plus</a>
-                <a href="contact.html" class="cta-button cta-secondary">Nous contacter</a>
-            </div>
-        </div>
-    </section>
-
-    </main>
-    <footer>
-        <div class="container">
-            <p>&copy; 2026 Meuz'MUN. Tous droits réservés.</p>
-            <p>Événement pédagogique indépendant, non affilié à l'Organisation des Nations Unies.</p>
-            <div class="footer-links">
-                <a href="mentions-legales.html">Mentions légales</a>
-                <a href="confidentialite.html">Confidentialité</a>
-                <a href="confidentialite.html#cookies">Cookies</a>
-                <a href="reglement.html">Règlement</a>
-            </div>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
-</body>
-</html>
+<!doctype html>
+<html lang="fr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-src 'none'; connect-src 'none'; worker-src 'none'"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow">
+<title>Conférence 2026 à Verdun — Meuz’MUN</title><meta name="description" content="Simulation des Nations Unies des lycées de la Meuse, les 1ᵉʳ et 2 avril 2026 à Verdun. Programme, comités et guides.">
+<link rel="canonical" href="https://yeeqze.github.io/Meuz-MUN/index.html"><link rel="alternate" hreflang="fr" href="https://yeeqze.github.io/Meuz-MUN/index.html"><link rel="alternate" hreflang="en" href="https://yeeqze.github.io/Meuz-MUN/en/index.html">
+<meta property="og:title" content="Conférence 2026 à Verdun — Meuz’MUN"><meta property="og:description" content="Simulation des Nations Unies des lycées de la Meuse, les 1ᵉʳ et 2 avril 2026 à Verdun. Programme, comités et guides.">
+<meta property="og:type" content="website"><meta property="og:locale" content="fr_FR"><meta property="og:url" content="https://yeeqze.github.io/Meuz-MUN/index.html"><meta property="og:image" content="https://yeeqze.github.io/Meuz-MUN/assets/partage-fr.jpg">
+<link rel="icon" href="assets/logo.svg"><link rel="preload" href="assets/serif.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="assets/site.css">
+<script defer src="assets/site.js"></script></head>
+<body><a href="#main" class="skip">Aller au contenu</a><header><div class="wrap bar">
+ <a class="brand" href="index.html"><img width="54" height="54" alt="" src="assets/logo.svg">Meuz’MUN</a><nav id="menu" aria-label="Navigation principale"><details class="drop"><summary class="navlink">La conférence<svg class="icon i-down" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9L12 15L18 9"/></svg></summary><div><a class="" href="about.html" >Le projet</a><a class="" href="equipe.html" >Secrétariat général</a><a class="" href="lycees.html" >Lycées et délégations</a><a class="" href="archives.html" >Actualités et archives</a></div></details><a class="navlink" href="programme.html" >Programme</a><a class="navlink" href="comites.html" >Comités</a><a class="navlink" href="ressources.html" >Ressources</a><details class="drop"><summary class="navlink">Infos pratiques<svg class="icon i-down" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9L12 15L18 9"/></svg></summary><div><a class="" href="contact.html" >Accès et contact</a><a class="" href="faq.html" >Questions fréquentes</a><a class="" href="reglement.html" >Règlement</a></div></details><a class="btn mobile-action" href="delegues.html" >Espace délégué<svg class="icon i-up" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19L19 5M6 5H19V18"/></svg></a></nav>
+ <div class="tools"><a class="lang" href="en/index.html" hreflang="en" aria-label="Switch to English"><svg class="icon i-globe" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12A10 10 0 1 1 2 12A10 10 0 1 1 22 12M16 12A4 10 0 1 1 8 12A4 10 0 1 1 16 12M2 12H22"/></svg>EN</a>
+ <button class="mode js" aria-label="Mode sombre" aria-pressed="false"><svg class="icon i-moon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M21 13A9 9 0 0 1 11 3A9.1 9.1 0 1 0 21 13Z"/></svg><svg class="icon i-sun" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M17 12A5 5 0 1 1 7 12A5 5 0 1 1 17 12M12 2V4M12 20V22M2 12H4M20 12H22M5 5L6 6M18 18L19 19M5 19L6 18M18 6L19 5"/></svg></button>
+ <a class="btn desktop-action" href="delegues.html" >Espace délégué<svg class="icon i-up" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19L19 5M6 5H19V18"/></svg></a>
+ <button id="toggle" class="js" aria-controls="menu" aria-expanded="false" aria-label="Menu"><svg class="icon i-menu" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5H21M3 12H21M3 19H21"/></svg><svg class="icon i-close" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5L19 19M19 5L5 19"/></svg></button></div></div></header><main id="main"><h1 class="sr">Meuz’MUN 2026</h1><section class="hero" aria-label="À la une"><div aria-live="polite"><div class="slide drapeaux" ><div class="wrap"><span class="kicker">Édition 2026</span>
+  <div class="headline">Meuz’MUN</div><p>La simulation des Nations Unies<br>des lycéens de la Meuse.</p>
+  <div class="meta"><svg class="icon i-date" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5H19Q21 5 21 7V19Q21 21 19 21H5Q3 21 3 19V7Q3 5 5 5M7 3V7M17 3V7M3 10H21M8 14H9M14 14H15M8 17H9"/></svg>1ᵉʳ et 2 avril 2026<i></i><svg class="icon i-pin" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22S4 14 4 10A8 8 0 1 1 20 10Q20 14 12 22M15 10A3 3 0 1 1 9 10A3 3 0 1 1 15 10"/></svg>Verdun, France</div>
+  <div class="actions"><a class="btn gold" href="programme.html" >Voir le programme<svg class="icon i-next" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5L20 12L13 19"/></svg></a><a class="btn ghost" href="about.html" >La conférence</a></div></div></div><div class="slide vallee" hidden><div class="wrap"><span class="kicker">Le thème de l’édition</span>
+  <h2 class="headline">Biodiversité</h2><p>Comment protéger la biodiversité et les ressources naturelles face à la croissance démographique et économique ?</p>
+  <div class="meta"><svg class="icon i-date" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5H19Q21 5 21 7V19Q21 21 19 21H5Q3 21 3 19V7Q3 5 5 5M7 3V7M17 3V7M3 10H21M8 14H9M14 14H15M8 17H9"/></svg>1ᵉʳ et 2 avril 2026<i></i><svg class="icon i-pin" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22S4 14 4 10A8 8 0 1 1 20 10Q20 14 12 22M15 10A3 3 0 1 1 9 10A3 3 0 1 1 15 10"/></svg>Verdun, France</div>
+  <div class="actions"><a class="btn gold" href="comites.html" >Les quatre comités<svg class="icon i-next" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5L20 12L13 19"/></svg></a><a class="btn ghost" href="lycees.html" >Les délégations</a></div></div></div><div class="slide tribune" hidden><div class="wrap"><span class="kicker">Espace délégué</span>
+  <h2 class="headline">À la tribune</h2><p>Du premier discours au vote final, préparez chaque étape de la simulation.</p>
+  <div class="meta"><svg class="icon i-date" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5H19Q21 5 21 7V19Q21 21 19 21H5Q3 21 3 19V7Q3 5 5 5M7 3V7M17 3V7M3 10H21M8 14H9M14 14H15M8 17H9"/></svg>1ᵉʳ et 2 avril 2026<i></i><svg class="icon i-pin" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22S4 14 4 10A8 8 0 1 1 20 10Q20 14 12 22M15 10A3 3 0 1 1 9 10A3 3 0 1 1 15 10"/></svg>Verdun, France</div>
+  <div class="actions"><a class="btn gold" href="delegues.html" >S’entraîner<svg class="icon i-next" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5L20 12L13 19"/></svg></a><a class="btn ghost" href="ressources.html" >Les documents</a></div></div></div></div>
+ <div class="wrap controls js"><div class="counter"><span>01</span><i></i>03</div>
+ <button aria-label="Diapositive précédente"><svg class="icon i-prev" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4M11 5L4 12L11 19"/></svg></button><button aria-label="Diapositive suivante"><svg class="icon i-next" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5L20 12L13 19"/></svg></button></div></section><div class="stats"><div class="wrap"><div><svg class="icon i-group" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M15 8A3 3 0 1 1 9 8A3 3 0 1 1 15 8M6 21V19Q6 14 12 14T18 19V21M18 6Q22 9 18 11M19 14Q23 15 23 19M6 6Q2 9 6 11M5 14Q1 15 1 19"/></svg><div><b>150</b>Participants attendus</div></div><div><svg class="icon i-building" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9L12 3L22 9ZM5 12V18M10 12V18M14 12V18M19 12V18M2 21H22"/></svg><div><b>4</b>Lycées partenaires</div></div><div><svg class="icon i-globe" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12A10 10 0 1 1 2 12A10 10 0 1 1 22 12M16 12A4 10 0 1 1 8 12A4 10 0 1 1 16 12M2 12H22"/></svg><div><b>4</b>Comités</div></div><div><svg class="icon i-talk" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4H16V14H8L3 18ZM19 8H22V21L17 17H11M7 8H12M7 11H10"/></svg><div><b>2</b>Langues de débat</div></div></div></div>
+ <section class="wrap feature pad"><div><span class="kicker">Thème de la conférence</span><h2>La biodiversité en débat</h2><p>Comment protéger la biodiversité et les ressources naturelles face à la croissance démographique et économique ?</p><a class="more" href="about.html" >Découvrir le projet<svg class="icon i-next" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5L20 12L13 19"/></svg></a></div>
+ <img src="assets/vallee.webp" alt="" loading="lazy"></section>
+ <section class="tint pad"><div class="wrap"><span class="kicker">Sessions · 2026</span><h2>Les quatre comités</h2><div class="cards four"><a href="comites.html#HLPF" class="panel tile"><svg class="icon i-globe" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12A10 10 0 1 1 2 12A10 10 0 1 1 22 12M16 12A4 10 0 1 1 8 12A4 10 0 1 1 16 12M2 12H22"/></svg><small>Bar-le-Duc · FR</small><h3>HLPF</h3><p>Développement durable</p><svg class="icon i-next" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5L20 12L13 19"/></svg></a><a href="comites.html#UNDRR" class="panel tile"><svg class="icon i-shield" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L21 6Q21 18 12 22Q3 18 3 6ZM8 12L11 15L16 9"/></svg><small>Verdun · FR</small><h3>UNDRR</h3><p>Réduction des risques</p><svg class="icon i-next" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5L20 12L13 19"/></svg></a><a href="comites.html#FAO" class="panel tile"><svg class="icon i-leaf" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M20 3C14 7 3 1 4 15Q4 20 11 20Q22 20 20 3ZM3 22L15 10"/></svg><small>Stenay · EN</small><h3>FAO</h3><p>Sécurité alimentaire</p><svg class="icon i-next" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5L20 12L13 19"/></svg></a><a href="comites.html#UNESCO" class="panel tile"><svg class="icon i-building" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9L12 3L22 9ZM5 12V18M10 12V18M14 12V18M19 12V18M2 21H22"/></svg><small>Commercy · EN</small><h3>UNESCO</h3><p>Éducation et patrimoine</p><svg class="icon i-next" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5L20 12L13 19"/></svg></a></div></div></section>
+ <section id="programme" class="wrap pad"><span class="kicker">Verdun · Centre mondial de la paix</span><h2>Deux jours de diplomatie</h2><div class="agenda"><div class="choices js"><button aria-pressed="true">Mercredi 1ᵉʳ avril</button><button aria-pressed="false">Jeudi 2 avril</button></div><div class="day"><h3>Mercredi 1ᵉʳ avril</h3><article><b>Matin</b><div><h4>Cérémonie d’ouverture</h4><p>Accueil des délégations, allocution du secrétariat général et présentation des règles de procédure.</p></div></article><article><b>Après-midi</b><div><h4>Premières séances en comité</h4><p>Discours de position des délégations et premières négociations entre pays.</p></div></article><article><b>Soirée</b><div><h4>Rencontre des délégations</h4><p>Temps d’échange entre les quatre comités au Lieu, à Verdun.</p></div></article></div><div class="day"><h3>Jeudi 2 avril</h3><article><b>Matin</b><div><h4>Négociation et rédaction</h4><p>Recherche d’alliés et rédaction des projets de résolution en groupes de travail.</p></div></article><article><b>Après-midi</b><div><h4>Vote et clôture</h4><p>Vote des résolutions, remise des prix et discours de clôture.</p></div></article></div></div><a class="more" href="programme.html" >Programme, calendrier et accès<svg class="icon i-next" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12H20M13 5L20 12L13 19"/></svg></a></section></main><footer><div class="wrap"><div class="foot"><div><a class="brand" href="index.html"><img width="54" height="54" alt="" src="assets/light.svg">Meuz’MUN</a><p>Simulation pédagogique indépendante, sans affiliation avec l’Organisation des Nations Unies.</p><a class="" href="mailto:contact.meuzmun@gmail.com" >contact.meuzmun@gmail.com</a></div><div><strong>Conférence</strong><a class="" href="about.html" >Le projet</a><a class="" href="programme.html" >Programme</a><a class="" href="comites.html" >Comités</a><a class="" href="lycees.html" >Lycées partenaires</a><a class="" href="archives.html" >Archives</a></div><div><strong>Délégations</strong><a class="" href="delegues.html" >Espace délégué</a><a class="" href="ressources.html" >Documents</a><a class="" href="reglement.html" >Règlement</a><a class="" href="faq.html" >FAQ</a><a class="" href="contact.html" >Contact</a></div><div><strong>Informations</strong><a class="" href="mentions-legales.html" >Mentions légales</a><a class="" href="confidentialite.html" >Confidentialité</a><a class="" href="conditions.html" >Conditions d’utilisation</a><a class="" href="accessibilite.html" >Accessibilité</a><a class="" href="securite.html" >Sécurité</a></div></div><div class="credit">© 2026 Meuz’MUN &nbsp; · &nbsp; Verdun, France</div></div></footer></body></html>

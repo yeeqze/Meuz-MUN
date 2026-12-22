@@ -1,13 +1,55 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://yeeqze.github.io/Meuz-MUN/index.html</loc><lastmod>2026-10-10</lastmod></url>
-  <url><loc>https://yeeqze.github.io/Meuz-MUN/about.html</loc><lastmod>2026-10-10</lastmod></url>
-  <url><loc>https://yeeqze.github.io/Meuz-MUN/comites.html</loc><lastmod>2026-10-10</lastmod></url>
-  <url><loc>https://yeeqze.github.io/Meuz-MUN/lycees.html</loc><lastmod>2026-10-10</lastmod></url>
-  <url><loc>https://yeeqze.github.io/Meuz-MUN/equipe.html</loc><lastmod>2026-10-10</lastmod></url>
-  <url><loc>https://yeeqze.github.io/Meuz-MUN/faq.html</loc><lastmod>2026-10-10</lastmod></url>
-  <url><loc>https://yeeqze.github.io/Meuz-MUN/contact.html</loc><lastmod>2026-10-10</lastmod></url>
-  <url><loc>https://yeeqze.github.io/Meuz-MUN/mentions-legales.html</loc><lastmod>2026-10-10</lastmod></url>
-  <url><loc>https://yeeqze.github.io/Meuz-MUN/confidentialite.html</loc><lastmod>2026-10-10</lastmod></url>
-  <url><loc>https://yeeqze.github.io/Meuz-MUN/reglement.html</loc><lastmod>2026-10-10</lastmod></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/index.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/programme.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/comites.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/fiche-guide.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/fiche-procedure.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/fiche-resolution.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/fiche-discours.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/fiche-charte.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/fiche-hlpf.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/fiche-undrr.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/fiche-fao.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/fiche-unesco.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/ressources.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/delegues.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/lycees.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/about.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/equipe.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/archives.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/faq.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/contact.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/mentions-legales.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/confidentialite.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/reglement.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/conditions.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/accessibilite.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/securite.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/en/index.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/en/programme.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/en/comites.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/en/fiche-guide.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/en/fiche-procedure.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/en/fiche-resolution.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/en/fiche-discours.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/en/fiche-charte.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/en/fiche-hlpf.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/en/fiche-undrr.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/en/fiche-fao.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/en/fiche-unesco.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/en/ressources.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/en/delegues.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/en/lycees.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/en/about.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/en/equipe.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/en/archives.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/en/faq.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/en/contact.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/en/mentions-legales.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/en/confidentialite.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/en/reglement.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/en/conditions.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/en/accessibilite.html</loc></url>
+<url><loc>https://yeeqze.github.io/Meuz-MUN/en/securite.html</loc></url>
 </urlset>

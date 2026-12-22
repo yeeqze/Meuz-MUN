@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-35 -35 70 70">
+<defs><g id="laurel" fill="#efcf8b">
+<path d="M-8 31Q25 23 27 -8Q26 23-8 31"/>
+<path id="leaf" d="M26 5Q25 -3 32 -9Q33 -1 26 5M25 5Q18 1 19 -6Q24 -2 25 5"/>
+<use href="#leaf" transform="rotate(18)"/><use href="#leaf" transform="rotate(36)"/><use href="#leaf" transform="rotate(54)"/><use href="#leaf" transform="rotate(72)"/><path d="M27 -6Q21 -12 23 -19Q29 -13 27 -6"/></g></defs>
+<use href="#laurel"/><use href="#laurel" transform="scale(-1 1)"/>
+<g fill="none" stroke="#ffffff" stroke-width="2.1" transform="translate(0 -3)"><circle r="19"/><ellipse rx="9" ry="19"/><path d="M-19 0H19M0 -19V19M-16 -10Q0 -5 16 -10M-16 10Q0 5 16 10"/></g>
+<path d="M0 -34Q0 -29 5 -29Q0 -29 0 -24Q0 -29-5 -29Q0 -29 0 -34" fill="#efcf8b"/></svg>
